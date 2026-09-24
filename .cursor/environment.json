@@ -1,0 +1,4 @@
+{
+  "name": "Field CTO X-Arch Business Case",
+  "install": "pip3 install --user -r requirements.txt"
+}

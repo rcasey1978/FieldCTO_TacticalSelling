@@ -1,0 +1,8 @@
+# Python dependencies for building the deck (.pptx) and one-pager (.pdf).
+#
+#   python3 build_deck.py            -> Field-CTO-XArch-Business-Case.pptx  (needs python-pptx)
+#   python3 build_onepager_pdf.py    -> one-pager-*.pdf                     (needs markdown + Chrome on PATH)
+#
+# The PDF build additionally requires Google Chrome/Chromium on PATH (headless print-to-PDF).
+python-pptx==1.0.2
+markdown==3.10.3
